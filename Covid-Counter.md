@@ -9,7 +9,6 @@ This helps keep an eye on current affairs regarding the gravity of this pandemic
 The call uses a simple get method using the [axios library](https://github.com/axios/axios):
 ```JavaScript
             axios.get(URL).then((data) => {
-                //console.log('FROM SERVER', data.data.FranceGlobalLiveData);
                 resolve({
                     death: data.data.FranceGlobalLiveData[0].deces,
                     hospital: data.data.FranceGlobalLiveData[0].hospitalises
