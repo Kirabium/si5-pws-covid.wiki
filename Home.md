@@ -7,6 +7,8 @@ Here we will explain the different features of our web-app.
 
 [Themes](https://github.com/Kirabium/si5-pws-covid/wiki/Covid-Counter)
 
+[Cases List](https://github.com/Kirabium/si5-pws-covid/wiki/Cases-List)
+
 ### Back-end
 
 [Routes](https://github.com/Kirabium/si5-pws-covid/wiki/Routes)
