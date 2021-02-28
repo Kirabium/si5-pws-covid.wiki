@@ -6,7 +6,7 @@ Our back-end server exposes multiple routes accessible for all of our data. Each
 
 ## Hospital Day
 
-This route exposes the amount of people hospitalised in France each day. It gives information on the sex of admitted patients that day and the number of patients in reanimation.
+This route exposes the amount of people hospitalised in France each day. It gives information on the sex of admitted patients (_:page\_num/:sexe_ route by Graulier Brice) that day and the number of patients in reanimation.
 
 ## Incidence Day
 
