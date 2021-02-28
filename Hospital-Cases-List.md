@@ -1,5 +1,0 @@
-# Hospital Cases List
-
-### Worked on by Virgile-Giovanni Fantauzzi
-
-This table gives some statistics on the hospitalised patients in France. Here you can see the number of hospitalised, people admitted in reanimation and the number of people let out every day in each French department. The list displays 20 elements at a time and gives the option to navigate from page to page. It is also possible to search by day to get information on specific dates.   
