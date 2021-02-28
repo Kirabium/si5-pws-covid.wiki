@@ -5,6 +5,7 @@
 
   *  [Covid Counter](https://github.com/Kirabium/si5-pws-covid/wiki/Covid-Counter)
   *  [Themes](https://github.com/Kirabium/si5-pws-covid/wiki/Themes)
+  *  [Cases List](https://github.com/Kirabium/si5-pws-covid/wiki/Cases-List)
 </details>
 
 <details>
