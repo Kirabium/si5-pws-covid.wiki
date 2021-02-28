@@ -2,7 +2,9 @@
 
 ### Worked on by Virgile-Giovanni Fantauzzi assisted by Gregory Hoareau, Aldric Ducreux and Brice Graulier
 
-Our back-end server exposes multiple routes accessible for all of our data. Each of these route provide different information on the pandemic in France and its subregions. For every single route there is a _:page\_num_ (by Gregory Hoareau) path variable to expose data packs by the 20 to not overload the request. Each route also has the _:year/:month/:day_ (by Graulier Brice) path variable to expose data relating to that route on a specific date. 
+Our back-end server exposes multiple routes accessible for all of our data. Each of these route provide different information on the pandemic in France and its subregions. For every single route there is a _:page\_num_ (by Gregory Hoareau) path variable to expose data packs by the 20 to not overload the request. Each route also has the _:year/:month/:day_ (by Graulier Brice) path variable to expose data relating to that route on a specific date.
+
+Each route has models related to them to easily identify the data it provides and help with the searching and filtering of information.
 
 ## Hospital Day
 
