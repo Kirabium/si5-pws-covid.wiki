@@ -9,6 +9,8 @@ Here we will explain the different features of our web-app.
 
 [Cases List](https://github.com/Kirabium/si5-pws-covid/wiki/Cases-List)
 
+[Department Statistics](https://github.com/Kirabium/si5-pws-covid/wiki/Department-Statistics)
+
 ### Back-end
 
 [Routes](https://github.com/Kirabium/si5-pws-covid/wiki/Routes)
